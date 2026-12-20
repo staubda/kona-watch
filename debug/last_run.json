@@ -1,0 +1,55 @@
+{
+ "started": "2026-12-20T15:00:20.105589Z",
+ "pages": [
+  {
+   "url": "https://www.autotrader.com/cars-for-sale/used-cars/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&fuelTypeGroup=ELE&sortBy=derivedpriceASC&numRecords=100&firstRecord=0",
+   "source": "autotrader",
+   "status": 200,
+   "title": "Autotrader - page unavailable",
+   "blocked": false,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 163,
+   "text_sample": "We're sorry for any inconvenience, but the site is currently unavailable.\nPlease contact our support team for help.\n\nIncident Number: 18.c1fd717.1797778821.d7672d1",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.carmax.com/cars/hyundai/kona-electric",
+   "source": "carmax",
+   "status": 200,
+   "title": "Used Electric Hyundai Kona near me for sale",
+   "blocked": false,
+   "vehicle_records": 17,
+   "json_responses_with_vin": 2,
+   "error": null,
+   "text_len": 5157,
+   "text_sample": "By accessing our site, you acknowledge that we and our partners use cookies and similar technologies as described in our Privacy Policy, and you agree to our Terms of Use.\nGot it\nSKIP TO MAIN CONTENT\nShop\nSell/Trade\nFinance\nResearch\nMore\nYour store for 60453\nOak Lawn\nSearch make, model, or keyword\nUnder $20,000\n2024 and newer\nUnder 30K miles\nGray ext.\nPower Seat(s)\nBlack int.\nParking Sensors\nAutomated Cruise Control\nNavigation System\nLeather Seats\nSunroof(s)\nRemote Start\nUsed Electric Hyundai Kona near me for sale\n17\u00a0matches\nShow filters\n3\nSave\n\u00a0search\nSort\nView more\nCompare\n2021 Hyundai Kona Electric\nSEL\n\u00b7\n29K mi\n$799 shipping\u2002\u00b7\u2002Dec 28-Jan 18\nEst. $311/mo\n\u00b7\n$18,998\nView more\nCompare\n2021 Hyundai Kona Electric\nLimited\n\u00b7\n43K mi\n$799 shipping\u2002\u00b7\u2002Dec 26-Jan 18\nEst. $311/mo\n\u00b7\n$18,998\nView more\nCompare\n2023 Hyundai Kona Electric\nLimited\n\u00b7\n15K mi\n$899 shipping\u2002\u00b7\u2002Dec 26-Jan 18\nEst. $403/mo\n\u00b7\n$23,998\nView more\nCompare\n2023 Hyundai Kona Electric\nSE\n\u00b7\n36K mi\n$1,199 shipping\u2002\u00b7\u2002Dec 26-Jan 18\nEst. $311/mo\n\u00b7\n$18,998\nView more\nCompare\n2023 Hyundai Kona Electric\nSE\n\u00b7\n31K mi\n$1,199 shipping\u2002\u00b7\u2002Dec 28-Jan 19\nEst. $328/mo\n\u00b7\n$19,998\nTry these next\nAffordable EVs\n3,966 matches\nModern Tech, Daily Comfort\n102,816 matches\nClassic Commuters\n7,795 matches\nSmall Cars, Big Personalities\n1,575 matches\nUnder $20,000\n28,626 matches\nView more\nCompare\n2024 Hyundai Kona Electric\nSEL\n\u00b7\n28K mi\n$799 shipping\u2002\u00b7\u2002Dec 28-Jan 18\nEst. $387/mo\n\u00b7\n$22,998\nView more\nCompare\n2023 Hyundai Kona Electric\nLimited\n\u00b7\n17K mi\n$1,399",
+   "raw_samples": [
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Car\", \"name\": \"2021 Hyundai Kona Electric SEL\", \"image\": \"https://img2.carmax.com/assets/28891707/hero.jpg?width=400&height=300\", \"vehicleIdentificationNumber\": \"KM8K23AG8MU123720\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Hyundai\"}, \"vehicleModelDate\": 2021, \"itemCondition\": \"https://schema.org/UsedCondition\", \"offers\": {\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 18998, \"priceCurrency\": \"USD\"}, \"model\": \"Kona Electric\", \"vehicleConfiguration\": \"SEL\", \"mileageFromOdometer\": {\"@type\": \"QuantitativeValue\", \"value\": 28650, \"unitCode\": \"SMI\"}, \"color\": \"Silver\", \"vehicleInteriorColor\": \"Black\", \"vehicleInteriorType\": \"Cloth Seats\", \"bodyType\": \"Sport Utility\", \"driveWheelConfiguration\": \"https://schema.org/FrontWheelDriveConfiguration\", \"vehicleEngine\": {\"@type\": \"EngineSpecification\", \"fuelType\": \"Electric\"}, \"vehicleTransmission\": \"Automatic\", \"fuelEfficiency\": null, \"numberOfDoors\": \"4\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Car\", \"name\": \"2021 Hyundai Kona Electric Limited\", \"image\": \"https://img2.carmax.com/assets/29106844/hero.jpg?width=400&height=300\", \"vehicleIdentificationNumber\": \"KM8K33AG9MU123349\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Hyundai\"}, \"vehicleModelDate\": 2021, \"itemCondition\": \"https://schema.org/UsedCondition\", \"offers\": {\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 18998, \"priceCurrency\": \"USD\"}, \"model\": \"Kona Electric\", \"vehicleConfiguration\": \"Limited\", \"mileageFromOdometer\": {\"@type\": \"QuantitativeValue\", \"value\": 42102, \"unitCode\": \"SMI\"}, \"color\": \"Silver\", \"vehicleInteriorColor\": \"Black\", \"vehicleInteriorType\": \"Leather Seats\", \"bodyType\": \"Sport Utility\", \"driveWheelConfiguration\": \"https://schema.org/FrontWheelDriveConfiguration\", \"vehicleEngine\": {\"@type\": \"EngineSpecification\", \"fuelType\": \"Electric\"}, \"vehicleTransmission\": \"Automatic\", \"fuelEfficiency\": null, \"numberOfDoors\": \"4\"}"
+   ]
+  },
+  {
+   "url": "https://www.carvana.com/cars/hyundai-kona-electric",
+   "source": "carvana",
+   "status": 403,
+   "title": "Just a moment...",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 263,
+   "text_sample": "www.carvana.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a6cf8500bf1eeb04\nPerformance and Security by Cloudflare\nPrivacy",
+   "raw_samples": []
+  }
+ ],
+ "errors": [],
+ "finished": "2026-12-20T15:01:07.178110Z",
+ "coverage": {
+  "autotrader": "0 records",
+  "carmax": "17 records",
+  "carvana": "BLOCKED"
+ },
+ "candidates": []
+}

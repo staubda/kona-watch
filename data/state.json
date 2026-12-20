@@ -1,1 +1,14 @@
-{"vins": {}, "runs": []}
+{
+ "runs": [
+  {
+   "candidates": 0,
+   "coverage": {
+    "autotrader": "0 records",
+    "carmax": "17 records",
+    "carvana": "BLOCKED"
+   },
+   "date": "2026-12-20"
+  }
+ ],
+ "vins": {}
+}
