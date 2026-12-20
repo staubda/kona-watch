@@ -143,7 +143,7 @@ def normalize(raw: dict, source: str, page_url: str) -> dict:
                  number=True, lo=0, hi=400000)
     if miles is None:
         miles = pick(flat, ["value"], parent_hint=("mileage", "odometer"), number=True, lo=0, hi=400000)
-    year = pick(flat, ["year", "modelyear", "modeldate"], number=True, lo=2000, hi=2030)
+    year = pick(flat, ["year", "modelyear", "modeldate", "vehiclemodeldate"], number=True, lo=2000, hi=2030)
     trim_txt = " ".join(str(x) for x in [
         pick(flat, ["trim", "trimname", "vehicleconfiguration", "style", "series"]),
         pick(flat, ["name"], parent_hint=("trim",)),
@@ -239,14 +239,11 @@ BLOCK_MARKERS = ("access denied", "just a moment", "are you a robot", "verify yo
 
 class Browser:
     def __init__(self, pw):
-        self.b = pw.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
-        self.ctx = self.b.new_context(
-            user_agent=("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-                        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"),
-            viewport={"width": 1366, "height": 900}, locale="en-US",
-            timezone_id="America/Los_Angeles",
-        )
-        self.ctx.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+        # Plain headless Chrome. No attempt to disguise automation: sites that
+        # block bots are reported as BLOCKED and skipped.
+        self.b = pw.chromium.launch(headless=True)
+        self.ctx = self.b.new_context(viewport={"width": 1366, "height": 900}, locale="en-US",
+                                      timezone_id="America/Los_Angeles")
 
     def load(self, url: str, source: str, wait_ms: int = 4000, scroll: bool = True) -> dict:
         """Open a page; return its text, HTML and every vehicle record found in its JSON."""
@@ -287,7 +284,8 @@ class Browser:
         finally:
             page.close()
         low = (info["title"] or "").lower() + " " + text[:3000].lower()
-        info["blocked"] = any(m in low for m in BLOCK_MARKERS) or (info["status"] or 0) in (403, 429)
+        info["blocked"] = (any(m in low for m in BLOCK_MARKERS) or (info["status"] or 0) in (403, 429)
+                           or ("currently unavailable" in low and "incident number" in low))
         raws: list = []
         for blob in json_blobs_from_html(html) + json_payloads:
             walk_vehicles(blob, raws)
@@ -388,10 +386,26 @@ def collect(br: Browser) -> tuple[dict, dict]:
             break
     coverage["autotrader"] = "BLOCKED" if at_blocked else f"{at_total} records"
 
-    for name in ("carmax", "carvana"):
+    for name in ("kbb", "carmax", "carvana"):
         url = CONFIG["sources"][name]
         res = br.load(url, name)
         coverage[name] = "BLOCKED" if res["info"]["blocked"] else f"{add(res['raws'], name, url)} records"
+
+    # Hand-added leads (any car seen anywhere); checked on the dealer's site every run
+    leads_path = ROOT / "leads.json"
+    if leads_path.exists():
+        for lead in json.loads(leads_path.read_text()):
+            vin = lead.get("vin", "").upper()
+            if not VIN_RE.match(vin):
+                continue
+            base = {"vin": vin, "source": "lead", "price": None, "miles": None, "year": None, "trim_text": "",
+                    "interior": None, "exterior": None, "dealer": None, "city": None, "state": None,
+                    "distance": None, "phone": None, "certified": False, "dealer_website": None, "url": None,
+                    "flags": [], "electric_hint": True}
+            base.update({k: v for k, v in lead.items() if k in base})
+            base["vin"] = vin
+            vehicles[vin] = merge(vehicles[vin], base) if vin in vehicles else base
+        coverage["leads"] = f"{len(json.loads(leads_path.read_text()))} hand-added"
 
     return vehicles, coverage
 
@@ -546,6 +560,9 @@ def main() -> int:
         br.b.close()
 
     cands = [v for v in cands if v.get("interior_class") != "light"]
+    for v in cands:
+        if v.get("dealer_price") and not v.get("price"):
+            v["price"] = v["dealer_price"]
 
     # ---- compare with memory
     today = TODAY.isoformat()
@@ -572,7 +589,7 @@ def main() -> int:
         rec["active"] = True
         vins[v["vin"]] = rec
 
-    sources_ok = all("BLOCKED" not in str(coverage.get(s, "")) for s in ("autotrader", "carmax", "carvana"))
+    sources_ok = all("BLOCKED" not in str(coverage.get(s, "")) for s in ("carmax",))
     gone = []
     seen_now = {v["vin"] for v in cands}
     for vin, rec in vins.items():

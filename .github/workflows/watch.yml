@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["watch.py", "config.json", ".github/workflows/watch.yml"]
+    paths: ["watch.py", "config.json", "leads.json", ".github/workflows/watch.yml"]
 
 permissions:
   contents: write
