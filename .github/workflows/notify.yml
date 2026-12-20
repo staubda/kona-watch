@@ -1,0 +1,29 @@
+name: Kona report notification
+
+# The watcher runs on David's Mac (car sites block cloud servers) and pushes
+# report.md here; this opens a GitHub issue so the report arrives by email.
+on:
+  push:
+    branches: [main]
+    paths: ["report.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post report as an issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create kona-report --color 1f6feb --description "Nightly Kona watch report" 2>/dev/null || true
+          for n in $(gh issue list --label kona-report --state open --json number -q '.[].number'); do
+            gh issue close "$n"
+          done
+          title="$(grep -m1 '^## ' report.md | sed 's/^## //')"
+          gh issue create --title "${title:-Kona watch report}" --body-file report.md --label kona-report
