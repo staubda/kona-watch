@@ -1,0 +1,25 @@
+{
+  "home_zip": "94925",
+  "local_radius_miles": 60,
+  "years": [2024, 2025],
+  "trims": {
+    "SEL": {"max_price": 25000},
+    "Limited": {"max_price": 29000}
+  },
+  "max_miles_exclusive": 30000,
+  "preferred_max_miles": 20000,
+  "price_drop_alert": 500,
+  "dark_interior_words": ["black", "charcoal", "dark gray", "dark grey", "ebony", "obsidian", "onyx"],
+  "light_interior_words": ["light gray", "light grey", "gray/light", "beige", "white", "ivory", "cream", "tan", "sand"],
+  "max_dealer_checks_per_run": 40,
+  "sources": {
+    "autotrader": "https://www.autotrader.com/cars-for-sale/used-cars/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&fuelTypeGroup=ELE&sortBy=derivedpriceASC&numRecords=100&firstRecord={first}",
+    "carmax": "https://www.carmax.com/cars/hyundai/kona-electric",
+    "carvana": "https://www.carvana.com/cars/hyundai-kona-electric"
+  },
+  "shipping_estimates": {
+    "west": {"states": ["CA", "OR", "NV", "AZ"], "low": 500, "high": 900},
+    "mid": {"states": ["WA", "ID", "UT", "CO", "NM", "WY", "MT", "TX"], "low": 900, "high": 1500},
+    "far": {"low": 1300, "high": 2000}
+  }
+}
