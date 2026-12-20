@@ -386,10 +386,19 @@ def collect(br: Browser) -> tuple[dict, dict]:
             break
     coverage["autotrader"] = "BLOCKED" if at_blocked else f"{at_total} records"
 
-    for name in ("kbb", "carmax", "carvana"):
-        url = CONFIG["sources"][name]
-        res = br.load(url, name)
-        coverage[name] = "BLOCKED" if res["info"]["blocked"] else f"{add(res['raws'], name, url)} records"
+    if at_blocked or at_total == 0:
+        kb_total, kb_blocked, seen_before = 0, False, len(vehicles)
+        for first in (0, 100, 200, 300):
+            url = CONFIG["sources"]["kbb"].format(first=first)
+            res = br.load(url, "kbb")
+            if res["info"]["blocked"]:
+                kb_blocked = True
+                break
+            kb_total += add(res["raws"], "kbb", url)
+            if len(vehicles) == seen_before:
+                break
+            seen_before = len(vehicles)
+        coverage["kbb (backup)"] = "BLOCKED" if kb_blocked else f"{kb_total} records"
 
     # Hand-added leads (any car seen anywhere); checked on the dealer's site every run
     leads_path = ROOT / "leads.json"
@@ -466,10 +475,16 @@ def verify_on_dealer_site(br: Browser, v: dict) -> None:
         return
     p = urlparse(site)
     base = f"{p.scheme or 'https'}://{p.netloc}"
+    blocked = 0
     for pat in DEALER_SEARCH_PATTERNS:
         url = base + pat.format(vin=vin)
         res = br.load(url, "dealer", wait_ms=3000, scroll=False)
-        if res["info"]["blocked"] or res["info"]["error"]:
+        if res["info"]["blocked"]:
+            blocked += 1
+            if blocked >= 2:
+                break
+            continue
+        if res["info"]["error"]:
             continue
         hay = res["html"].upper() + res["text"].upper()
         if vin in hay:
@@ -494,7 +509,10 @@ def verify_on_dealer_site(br: Browser, v: dict) -> None:
             else:
                 v["verify"], v["verify_why"], v["verify_url"] = "confirmed", "VIN shown on dealer site", url
             return
-    v["verify"], v["verify_why"] = "unconfirmed", f"VIN not found on {p.netloc} (site layout unknown or car gone)"
+    if blocked:
+        v["verify"], v["verify_why"] = "unconfirmed", f"{p.netloc} blocks automated checks"
+    else:
+        v["verify"], v["verify_why"] = "unconfirmed", f"VIN not found on {p.netloc} (unknown site layout, or car gone)"
 
 
 # ----------------------------------------------------------------------------
@@ -548,7 +566,7 @@ def main() -> int:
         cands.sort(key=sort_key)
         checks = 0
         for v in cands:
-            if checks >= CONFIG["max_dealer_checks_per_run"]:
+            if checks >= int(os.environ.get("MAX_CHECKS", CONFIG["max_dealer_checks_per_run"])):
                 v["verify"], v["verify_why"] = "unconfirmed", "not checked tonight (check limit)"
                 continue
             try:
@@ -589,7 +607,7 @@ def main() -> int:
         rec["active"] = True
         vins[v["vin"]] = rec
 
-    sources_ok = all("BLOCKED" not in str(coverage.get(s, "")) for s in ("carmax",))
+    sources_ok = "BLOCKED" not in str(coverage.get("autotrader", "")) and len(vehicles) > 20
     gone = []
     seen_now = {v["vin"] for v in cands}
     for vin, rec in vins.items():
@@ -648,6 +666,14 @@ def main() -> int:
 
     post_issue(report, len(new_conf_local) + len(new_conf_nat), len(drops), len(gone))
     print(report)
+    from collections import Counter
+    why = Counter(re.sub(r"[\w.-]+\.(com|net|org|us)", "<site>", v.get("verify_why", "")) for v in cands)
+    print("\n=== SUMMARY (send this to Claude) ===")
+    print("coverage:", coverage)
+    print("vins seen:", len(vehicles), "| matches:", len(cands), "| confirmed:", len(confirmed))
+    print("dealer check outcomes:", dict(why))
+    sample = vehicles[next(iter(vehicles))] if vehicles else {}
+    print("fields present in listings:", sorted(k for k, v in sample.items() if v not in (None, "", [], False)))
     return 0
 
 

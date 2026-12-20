@@ -36,12 +36,10 @@
     "tan",
     "sand"
   ],
-  "max_dealer_checks_per_run": 40,
+  "max_dealer_checks_per_run": 200,
   "sources": {
     "autotrader": "https://www.autotrader.com/cars-for-sale/used-cars/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&fuelTypeGroup=ELE&sortBy=derivedpriceASC&numRecords=100&firstRecord={first}",
-    "carmax": "https://www.carmax.com/cars/hyundai/kona-electric",
-    "carvana": "https://www.carvana.com/cars/hyundai-kona-electric",
-    "kbb": "https://www.kbb.com/cars-for-sale/used/electric/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&sortBy=derivedpriceASC&numRecords=100"
+    "kbb": "https://www.kbb.com/cars-for-sale/used/electric/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&sortBy=derivedpriceASC&numRecords=100&firstRecord={first}"
   },
   "shipping_estimates": {
     "west": {
