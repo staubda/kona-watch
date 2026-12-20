@@ -8,7 +8,62 @@
     "carvana": "BLOCKED"
    },
    "date": "2026-12-20"
+  },
+  {
+   "candidates": 2,
+   "coverage": {
+    "autotrader": "BLOCKED",
+    "carmax": "17 records",
+    "carvana": "BLOCKED",
+    "kbb": "BLOCKED",
+    "leads": "1 hand-added"
+   },
+   "date": "2026-12-20"
   }
  ],
- "vins": {}
+ "vins": {
+  "KM8HC3A60RU013721": {
+   "active": true,
+   "certified": false,
+   "city": null,
+   "dealer": null,
+   "exterior": "White",
+   "first_seen": "2026-12-20",
+   "interior": null,
+   "last_seen": "2026-12-20",
+   "miles": 6681.0,
+   "missed_runs": 0,
+   "prices": [
+    [
+     "2026-12-20",
+     24998.0
+    ]
+   ],
+   "source": "carmax",
+   "state": null,
+   "trim": "SEL",
+   "url": null,
+   "verify": "confirmed",
+   "year": 2024
+  },
+  "KM8HC3A62RU014529": {
+   "active": true,
+   "certified": true,
+   "city": "Concord",
+   "dealer": "Future Hyundai of Concord",
+   "exterior": null,
+   "first_seen": "2026-12-20",
+   "interior": null,
+   "last_seen": "2026-12-20",
+   "miles": null,
+   "missed_runs": 0,
+   "prices": [],
+   "source": "lead",
+   "state": "CA",
+   "trim": "SEL",
+   "url": null,
+   "verify": "unconfirmed",
+   "year": 2024
+  }
+ }
 }

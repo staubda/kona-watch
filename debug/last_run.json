@@ -1,17 +1,30 @@
 {
- "started": "2026-12-20T15:00:20.105589Z",
+ "started": "2026-12-20T15:08:26.022812Z",
  "pages": [
   {
    "url": "https://www.autotrader.com/cars-for-sale/used-cars/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&fuelTypeGroup=ELE&sortBy=derivedpriceASC&numRecords=100&firstRecord=0",
    "source": "autotrader",
    "status": 200,
    "title": "Autotrader - page unavailable",
-   "blocked": false,
+   "blocked": true,
    "vehicle_records": 0,
    "json_responses_with_vin": 0,
    "error": null,
-   "text_len": 163,
-   "text_sample": "We're sorry for any inconvenience, but the site is currently unavailable.\nPlease contact our support team for help.\n\nIncident Number: 18.c1fd717.1797778821.d7672d1",
+   "text_len": 165,
+   "text_sample": "We're sorry for any inconvenience, but the site is currently unavailable.\nPlease contact our support team for help.\n\nIncident Number: 18.d06bdc17.1797779306.1e9c6b3a",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.kbb.com/cars-for-sale/used/electric/hyundai/kona/corte-madera-ca?searchRadius=0&startYear=2024&endYear=2025&sortBy=derivedpriceASC&numRecords=100",
+   "source": "kbb",
+   "status": 403,
+   "title": "Access Denied",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 250,
+   "text_sample": "Access Denied\nYou don't have permission to access \"http://www.kbb.com/cars-for-sale/used/electric/hyundai/kona/corte-madera-ca?\" on this server.\n\nReference #18.ce6bdc17.1797779316.1f2c5dc1\n\nhttps://errors.edgesuite.net/18.ce6bdc17.1797779316.1f2c5dc1",
    "raw_samples": []
   },
   {
@@ -23,11 +36,11 @@
    "vehicle_records": 17,
    "json_responses_with_vin": 2,
    "error": null,
-   "text_len": 5157,
-   "text_sample": "By accessing our site, you acknowledge that we and our partners use cookies and similar technologies as described in our Privacy Policy, and you agree to our Terms of Use.\nGot it\nSKIP TO MAIN CONTENT\nShop\nSell/Trade\nFinance\nResearch\nMore\nYour store for 60453\nOak Lawn\nSearch make, model, or keyword\nUnder $20,000\n2024 and newer\nUnder 30K miles\nGray ext.\nPower Seat(s)\nBlack int.\nParking Sensors\nAutomated Cruise Control\nNavigation System\nLeather Seats\nSunroof(s)\nRemote Start\nUsed Electric Hyundai Kona near me for sale\n17\u00a0matches\nShow filters\n3\nSave\n\u00a0search\nSort\nView more\nCompare\n2021 Hyundai Kona Electric\nSEL\n\u00b7\n29K mi\n$799 shipping\u2002\u00b7\u2002Dec 28-Jan 18\nEst. $311/mo\n\u00b7\n$18,998\nView more\nCompare\n2021 Hyundai Kona Electric\nLimited\n\u00b7\n43K mi\n$799 shipping\u2002\u00b7\u2002Dec 26-Jan 18\nEst. $311/mo\n\u00b7\n$18,998\nView more\nCompare\n2023 Hyundai Kona Electric\nLimited\n\u00b7\n15K mi\n$899 shipping\u2002\u00b7\u2002Dec 26-Jan 18\nEst. $403/mo\n\u00b7\n$23,998\nView more\nCompare\n2023 Hyundai Kona Electric\nSE\n\u00b7\n36K mi\n$1,199 shipping\u2002\u00b7\u2002Dec 26-Jan 18\nEst. $311/mo\n\u00b7\n$18,998\nView more\nCompare\n2023 Hyundai Kona Electric\nSE\n\u00b7\n31K mi\n$1,199 shipping\u2002\u00b7\u2002Dec 28-Jan 19\nEst. $328/mo\n\u00b7\n$19,998\nTry these next\nAffordable EVs\n3,966 matches\nModern Tech, Daily Comfort\n102,816 matches\nClassic Commuters\n7,795 matches\nSmall Cars, Big Personalities\n1,575 matches\nUnder $20,000\n28,626 matches\nView more\nCompare\n2024 Hyundai Kona Electric\nSEL\n\u00b7\n28K mi\n$799 shipping\u2002\u00b7\u2002Dec 28-Jan 18\nEst. $387/mo\n\u00b7\n$22,998\nView more\nCompare\n2023 Hyundai Kona Electric\nLimited\n\u00b7\n17K mi\n$1,399",
+   "text_len": 5151,
+   "text_sample": "By accessing our site, you acknowledge that we and our partners use cookies and similar technologies as described in our Privacy Policy, and you agree to our Terms of Use.\nGot it\nSKIP TO MAIN CONTENT\nShop\nSell/Trade\nFinance\nResearch\nMore\nYour store for 27616\nCapital Boulevard\nSearch make, model, or keyword\nUnder 30K miles\nUnder $20,000\nPower Seat(s)\nBlack int.\nWhite ext.\n2024 and newer\nAutomated Cruise Control\nLeather Seats\nRemote Start\nNavigation System\nParking Sensors\nSunroof(s)\nUsed Electric Hyundai Kona near me for sale\n17\u00a0matches\nShow filters\n3\nSave\n\u00a0search\nSort\nView more\nCompare\n2021 Hyundai Kona Electric\nLimited\n\u00b7\n43K mi\n$299 shipping\u2002\u00b7\u2002Dec 26-30\nEst. $288/mo\n\u00b7\n$18,998\nView more\nCompare\n2021 Hyundai Kona Electric\nSEL\n\u00b7\n29K mi\n$299 shipping\u2002\u00b7\u2002Dec 26-31\nEst. $288/mo\n\u00b7\n$18,998\nView more\nCompare\n2023 Hyundai Kona Electric\nLimited\n\u00b7\n15K mi\n$399 shipping\u2002\u00b7\u2002Dec 26-31\nEst. $374/mo\n\u00b7\n$23,998\nView more\nCompare\n2023 Hyundai Kona Electric\nSE\n\u00b7\n31K mi\n$1,199 shipping\u2002\u00b7\u2002Dec 26-Jan 1\nEst. $305/mo\n\u00b7\n$19,998\nView more\nCompare\n2023 Hyundai Kona Electric\nSE\n\u00b7\n36K mi\n$349 shipping\u2002\u00b7\u2002Dec 26-31\nEst. $288/mo\n\u00b7\n$18,998\nTry these next\nAffordable EVs\n3,966 matches\nModern Tech, Daily Comfort\n102,809 matches\nClassic Commuters\n7,795 matches\nSmall Cars, Big Personalities\n1,575 matches\nPrice drops\n17,291 matches\nView more\nCompare\n2023 Hyundai Kona Electric\nLimited\n\u00b7\n17K mi\n$1,999 shipping\u2002\u00b7\u2002Dec 30-Jan 8\nEst. $357/mo\n\u00b7\n$22,998\nView more\nCompare\n2025 Hyundai Kona Electric\nLimited\n\u00b7\n16K mi\n$1,999 shipp",
    "raw_samples": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"Car\", \"name\": \"2021 Hyundai Kona Electric SEL\", \"image\": \"https://img2.carmax.com/assets/28891707/hero.jpg?width=400&height=300\", \"vehicleIdentificationNumber\": \"KM8K23AG8MU123720\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Hyundai\"}, \"vehicleModelDate\": 2021, \"itemCondition\": \"https://schema.org/UsedCondition\", \"offers\": {\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 18998, \"priceCurrency\": \"USD\"}, \"model\": \"Kona Electric\", \"vehicleConfiguration\": \"SEL\", \"mileageFromOdometer\": {\"@type\": \"QuantitativeValue\", \"value\": 28650, \"unitCode\": \"SMI\"}, \"color\": \"Silver\", \"vehicleInteriorColor\": \"Black\", \"vehicleInteriorType\": \"Cloth Seats\", \"bodyType\": \"Sport Utility\", \"driveWheelConfiguration\": \"https://schema.org/FrontWheelDriveConfiguration\", \"vehicleEngine\": {\"@type\": \"EngineSpecification\", \"fuelType\": \"Electric\"}, \"vehicleTransmission\": \"Automatic\", \"fuelEfficiency\": null, \"numberOfDoors\": \"4\"}",
-    "{\"@context\": \"https://schema.org\", \"@type\": \"Car\", \"name\": \"2021 Hyundai Kona Electric Limited\", \"image\": \"https://img2.carmax.com/assets/29106844/hero.jpg?width=400&height=300\", \"vehicleIdentificationNumber\": \"KM8K33AG9MU123349\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Hyundai\"}, \"vehicleModelDate\": 2021, \"itemCondition\": \"https://schema.org/UsedCondition\", \"offers\": {\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 18998, \"priceCurrency\": \"USD\"}, \"model\": \"Kona Electric\", \"vehicleConfiguration\": \"Limited\", \"mileageFromOdometer\": {\"@type\": \"QuantitativeValue\", \"value\": 42102, \"unitCode\": \"SMI\"}, \"color\": \"Silver\", \"vehicleInteriorColor\": \"Black\", \"vehicleInteriorType\": \"Leather Seats\", \"bodyType\": \"Sport Utility\", \"driveWheelConfiguration\": \"https://schema.org/FrontWheelDriveConfiguration\", \"vehicleEngine\": {\"@type\": \"EngineSpecification\", \"fuelType\": \"Electric\"}, \"vehicleTransmission\": \"Automatic\", \"fuelEfficiency\": null, \"numberOfDoors\": \"4\"}"
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Car\", \"name\": \"2021 Hyundai Kona Electric Limited\", \"image\": \"https://img2.carmax.com/assets/29106844/hero.jpg?width=400&height=300\", \"vehicleIdentificationNumber\": \"KM8K33AG9MU123349\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Hyundai\"}, \"vehicleModelDate\": 2021, \"itemCondition\": \"https://schema.org/UsedCondition\", \"offers\": {\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 18998, \"priceCurrency\": \"USD\"}, \"model\": \"Kona Electric\", \"vehicleConfiguration\": \"Limited\", \"mileageFromOdometer\": {\"@type\": \"QuantitativeValue\", \"value\": 42102, \"unitCode\": \"SMI\"}, \"color\": \"Silver\", \"vehicleInteriorColor\": \"Black\", \"vehicleInteriorType\": \"Leather Seats\", \"bodyType\": \"Sport Utility\", \"driveWheelConfiguration\": \"https://schema.org/FrontWheelDriveConfiguration\", \"vehicleEngine\": {\"@type\": \"EngineSpecification\", \"fuelType\": \"Electric\"}, \"vehicleTransmission\": \"Automatic\", \"fuelEfficiency\": null, \"numberOfDoors\": \"4\"}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"Car\", \"name\": \"2021 Hyundai Kona Electric SEL\", \"image\": \"https://img2.carmax.com/assets/28891707/hero.jpg?width=400&height=300\", \"vehicleIdentificationNumber\": \"KM8K23AG8MU123720\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Hyundai\"}, \"vehicleModelDate\": 2021, \"itemCondition\": \"https://schema.org/UsedCondition\", \"offers\": {\"@type\": \"Offer\", \"availability\": \"https://schema.org/InStock\", \"price\": 18998, \"priceCurrency\": \"USD\"}, \"model\": \"Kona Electric\", \"vehicleConfiguration\": \"SEL\", \"mileageFromOdometer\": {\"@type\": \"QuantitativeValue\", \"value\": 28650, \"unitCode\": \"SMI\"}, \"color\": \"Silver\", \"vehicleInteriorColor\": \"Black\", \"vehicleInteriorType\": \"Cloth Seats\", \"bodyType\": \"Sport Utility\", \"driveWheelConfiguration\": \"https://schema.org/FrontWheelDriveConfiguration\", \"vehicleEngine\": {\"@type\": \"EngineSpecification\", \"fuelType\": \"Electric\"}, \"vehicleTransmission\": \"Automatic\", \"fuelEfficiency\": null, \"numberOfDoors\": \"4\"}"
    ]
   },
   {
@@ -40,16 +53,133 @@
    "json_responses_with_vin": 0,
    "error": null,
    "text_len": 263,
-   "text_sample": "www.carvana.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a6cf8500bf1eeb04\nPerformance and Security by Cloudflare\nPrivacy",
+   "text_sample": "www.carvana.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a6cf911089d4c97e\nPerformance and Security by Cloudflare\nPrivacy",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.futurehyundaiofconcord.com/used-vehicles/?q=KM8HC3A62RU014529",
+   "source": "dealer",
+   "status": 403,
+   "title": "Attention Required! | Cloudflare",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 711,
+   "text_sample": "Sorry, you have been blocked\nYou are unable to access hyundai.websites.dealerinspire.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6cf917268213ad9 \u2022 Your IP: Click to reveal \u2022 Performance & security by Cloudflare",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.futurehyundaiofconcord.com/used-inventory/index.htm?search=KM8HC3A62RU014529",
+   "source": "dealer",
+   "status": 403,
+   "title": "Attention Required! | Cloudflare",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 711,
+   "text_sample": "Sorry, you have been blocked\nYou are unable to access hyundai.websites.dealerinspire.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6cf9188fa473ad9 \u2022 Your IP: Click to reveal \u2022 Performance & security by Cloudflare",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.futurehyundaiofconcord.com/searchused.aspx?q=KM8HC3A62RU014529",
+   "source": "dealer",
+   "status": 403,
+   "title": "Attention Required! | Cloudflare",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 711,
+   "text_sample": "Sorry, you have been blocked\nYou are unable to access hyundai.websites.dealerinspire.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6cf919f6bca3ad9 \u2022 Your IP: Click to reveal \u2022 Performance & security by Cloudflare",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.futurehyundaiofconcord.com/inventory/used?search=KM8HC3A62RU014529",
+   "source": "dealer",
+   "status": 403,
+   "title": "Attention Required! | Cloudflare",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 711,
+   "text_sample": "Sorry, you have been blocked\nYou are unable to access hyundai.websites.dealerinspire.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6cf91b5e88d3ad9 \u2022 Your IP: Click to reveal \u2022 Performance & security by Cloudflare",
+   "raw_samples": []
+  },
+  {
+   "url": "https://www.futurehyundaiofconcord.com/used-inventory?q=KM8HC3A62RU014529",
+   "source": "dealer",
+   "status": 403,
+   "title": "Attention Required! | Cloudflare",
+   "blocked": true,
+   "vehicle_records": 0,
+   "json_responses_with_vin": 0,
+   "error": null,
+   "text_len": 711,
+   "text_sample": "Sorry, you have been blocked\nYou are unable to access hyundai.websites.dealerinspire.com\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6cf91cc6ece3ad9 \u2022 Your IP: Click to reveal \u2022 Performance & security by Cloudflare",
    "raw_samples": []
   }
  ],
  "errors": [],
- "finished": "2026-12-20T15:01:07.178110Z",
+ "finished": "2026-12-20T15:09:44.785914Z",
  "coverage": {
-  "autotrader": "0 records",
+  "autotrader": "BLOCKED",
+  "kbb": "BLOCKED",
   "carmax": "17 records",
-  "carvana": "BLOCKED"
+  "carvana": "BLOCKED",
+  "leads": "1 hand-added"
  },
- "candidates": []
+ "candidates": [
+  {
+   "vin": "KM8HC3A60RU013721",
+   "source": "carmax",
+   "price": 24998.0,
+   "miles": 6681.0,
+   "year": 2024,
+   "trim_text": "SEL 2024 Hyundai Kona Electric SEL",
+   "interior": null,
+   "exterior": "White",
+   "dealer": null,
+   "city": null,
+   "state": null,
+   "distance": null,
+   "phone": null,
+   "certified": false,
+   "dealer_website": null,
+   "url": null,
+   "flags": [],
+   "electric_hint": true,
+   "trim": "SEL",
+   "interior_class": "unknown",
+   "verify": "confirmed",
+   "verify_why": "listed on carmax.com"
+  },
+  {
+   "vin": "KM8HC3A62RU014529",
+   "source": "lead",
+   "price": null,
+   "miles": null,
+   "year": 2024,
+   "trim_text": "SEL",
+   "interior": null,
+   "exterior": null,
+   "dealer": "Future Hyundai of Concord",
+   "city": "Concord",
+   "state": "CA",
+   "distance": 30,
+   "phone": null,
+   "certified": true,
+   "dealer_website": "https://www.futurehyundaiofconcord.com",
+   "url": null,
+   "flags": [],
+   "electric_hint": true,
+   "trim": "SEL",
+   "note": "missing price or miles",
+   "verify": "unconfirmed",
+   "verify_why": "VIN not found on www.futurehyundaiofconcord.com (site layout unknown or car gone)",
+   "interior_class": "unknown"
+  }
+ ]
 }
